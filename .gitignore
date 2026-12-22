@@ -3,3 +3,13 @@ csv/hcmc_pois.qmd
 *.qmd
 raster/SRTM.tif.aux.xml
 shape/vn_wards.gpkg
+vn/vn_wards/vn_wards/vn_wards.cpg
+vn/vn_wards/vn_wards/vn_wards.dbf
+vn/vn_wards/vn_wards/vn_wards.prj
+vn/vn_wards/vn_wards/vn_wards.shp
+vn/vn_wards/vn_wards/vn_wards.shx
+vn/vn_wards/vn_wards/vn_wards_point.cpg
+vn/vn_wards/vn_wards/vn_wards_point.dbf
+vn/vn_wards/vn_wards/vn_wards_point.prj
+vn/vn_wards/vn_wards/vn_wards_point.shp
+vn/vn_wards/vn_wards/vn_wards_point.shx
